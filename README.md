@@ -60,7 +60,7 @@ git clone https://github.com/zihadcse23/registration-form-with-javascript.git
 
 2. Open index.html in your web browser
 
-## File Structure
+3. File Structure
 
 registration-form/
 │
@@ -69,7 +69,7 @@ registration-form/
 ├── style.css           # Stylesheet
 └── script.js           # JavaScript functionality
 
-## Browser Compatibility
+4. Browser Compatibility
 -Chrome (latest)
 -Firefox (latest)
 -Safari (latest)
